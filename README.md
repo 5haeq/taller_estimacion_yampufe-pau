@@ -29,7 +29,9 @@ Estimación bottom-up del MVP del **Sistema de Gestión Académica Universitaria
 | Duración teórica | **2.45 semanas** |
 | Duración calendario | **3 semanas** (15 días hábiles) |
 | Utilización | **81.6 %** |
-| Holgura | 33.1 h |
+| Holgura vs esfuerzo ajustado | 33.1 h |
+
+> La utilización compara las 146.9 h ajustadas con las 180 h de capacidad total. La holgura de tareas frente a la capacidad semanal es 67.0 h (180 h − 113 h base).
 
 ## Distribución por bloque
 
